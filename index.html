@@ -776,6 +776,29 @@
               placeholder="Text input"
             ></textarea>
           </div>
+          <div class="agreement">
+            <input
+              class="sr-only agreement-input"
+              type="checkbox"
+              name="user-agreement"
+              id="user-agreement"
+              value="accepted"
+            />
+            <label class="agreement-label" for="user-agreement"
+              ><span class="agreement-box"
+                ><svg
+                  class="agreement-icon"
+                  width="9"
+                  height="7"
+                  aria-hidden="true"
+                >
+                  <use href="./images/icons.svg#check-mark"></use></svg></span
+              ><span
+                >I accept the terms and conditions of the
+                <a class="agreement-anchor" href="#">Privacy Policy</a></span
+              ></label
+            >
+          </div>
           <button class="primary-action" type="submit">Send</button>
         </form>
       </div>
