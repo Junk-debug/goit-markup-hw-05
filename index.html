@@ -706,6 +706,78 @@
         <h2 class="modal-title" id="modal-title">
           Leave your contacts and we will call you back
         </h2>
+        <form class="request-form">
+          <div class="request-field">
+            <label class="request-label" for="user-name">Name</label>
+            <div class="request-input-wrapper">
+              <input
+                class="request-input"
+                type="text"
+                name="user-name"
+                id="user-name"
+                autocomplete="name"
+              />
+              <svg
+                class="request-icon"
+                width="18"
+                height="24"
+                aria-hidden="true"
+              >
+                <use href="./images/icons.svg#person"></use>
+              </svg>
+            </div>
+          </div>
+          <div class="request-field">
+            <label class="request-label" for="user-phone">Phone</label>
+            <div class="request-input-wrapper">
+              <input
+                class="request-input"
+                type="tel"
+                name="user-phone"
+                id="user-phone"
+                autocomplete="tel"
+              />
+              <svg
+                class="request-icon"
+                width="18"
+                height="24"
+                aria-hidden="true"
+              >
+                <use href="./images/icons.svg#phone"></use>
+              </svg>
+            </div>
+          </div>
+          <div class="request-field">
+            <label class="request-label" for="user-email">Email</label>
+            <div class="request-input-wrapper">
+              <input
+                class="request-input"
+                type="email"
+                name="user-email"
+                id="user-email"
+                autocomplete="email"
+              />
+              <svg
+                class="request-icon"
+                width="18"
+                height="24"
+                aria-hidden="true"
+              >
+                <use href="./images/icons.svg#email"></use>
+              </svg>
+            </div>
+          </div>
+          <div class="request-field">
+            <label class="request-label" for="user-comment">Comment</label>
+            <textarea
+              class="request-comment"
+              name="user-comment"
+              id="user-comment"
+              placeholder="Text input"
+            ></textarea>
+          </div>
+          <button class="primary-action" type="submit">Send</button>
+        </form>
       </div>
     </div>
   </body>
