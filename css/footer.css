@@ -37,3 +37,62 @@
 .bottom-bar-social-list .social-anchor:focus {
   background-color: #31d0aa;
 }
+
+.bottom-bar-subscription {
+  margin-left: auto;
+}
+
+.subscription-form {
+  display: flex;
+  gap: 24px;
+}
+
+.subscription-input {
+  width: 264px;
+  height: 40px;
+  padding: 8px 16px;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  font-size: 12px;
+  line-height: 1.16667;
+  letter-spacing: 0.04em;
+  color: #fff;
+  background-color: transparent;
+  outline: none;
+  transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.subscription-input::placeholder {
+  color: #fff;
+}
+
+.subscription-input:focus {
+  border-color: #31d0aa;
+}
+
+.subscription-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-width: 165px;
+  padding: 8px 24px;
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #fff;
+  background-color: #4d5ae5;
+  cursor: pointer;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.subscription-submit:hover,
+.subscription-submit:focus {
+  background-color: #31d0aa;
+}
+
+.subscription-icon {
+  fill: #fff;
+}
