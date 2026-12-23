@@ -1,0 +1,39 @@
+.bottom-bar {
+  padding: 100px 0;
+  color: #f4f4fd;
+  background-color: #2e2f42;
+}
+
+.bottom-bar-container {
+  display: flex;
+}
+
+.bottom-bar-logo {
+  display: block;
+  width: fit-content;
+  margin-bottom: 16px;
+  color: #f4f4fd;
+}
+
+.bottom-bar-text {
+  width: 264px;
+}
+
+.bottom-bar-socials {
+  margin-left: 120px;
+}
+
+.bottom-bar-title {
+  margin-bottom: 16px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.bottom-bar-social-list {
+  gap: 16px;
+}
+
+.bottom-bar-social-list .social-anchor:hover,
+.bottom-bar-social-list .social-anchor:focus {
+  background-color: #31d0aa;
+}
