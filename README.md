@@ -8,7 +8,7 @@ Live page: https://junk-debug.github.io/goit-markup-hw-05/
 
 - `index.html`: page markup (header, Hero, Features, Team, Portfolio, footer, modal window)
 - `css/main.css`: only imports the other style files
-- `css/common.css`: modern-normalize, base and shared styles, `.container`, `.section`, `.sr-only`, `.primary-action`
+- `css/common.css`: base and shared styles, `.container`, `.section`, `.sr-only`, `.primary-action`
 - `css/header.css`, `hero.css`, `features.css`, `team.css`, `portfolio.css`, `footer.css`: styles of the page blocks
 - `css/modal.css`: backdrop, modal window and request form
 - `images/`: team, portfolio and Hero photos exported from the design
