@@ -1,4 +1,6 @@
 .hero {
+  max-width: 1440px;
+  margin: 0 auto;
   padding: 188px 0;
   text-align: center;
   background-color: #2e2f42;
@@ -7,9 +9,7 @@
     url('../images/hero.jpg');
   background-repeat: no-repeat;
   background-position: center;
-  background-size:
-    auto,
-    1440px 600px;
+  background-size: cover;
 }
 
 .hero-heading {
